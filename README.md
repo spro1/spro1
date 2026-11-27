@@ -1,5 +1,3 @@
-### Hey, I'm spro1
-
 I build tools that work offline — Kubernetes tooling, self-hosted apps, and local-first developer tools. Mostly Go and TypeScript.
 
 Your data stays on your servers. Every answer comes with evidence.
