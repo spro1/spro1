@@ -30,7 +30,6 @@ Your data stays on your servers. Every answer comes with evidence.
 **🎲 Side projects**
 
 - [**lotto-lab**](https://spro1.github.io/lotto-lab/) — A lotto 6/45 stats lab that grades its own picks every week against random ones. GitHub Actions and Pages, no server. In Korean.
-- [**CutGuide**](https://spro1.github.io/cutguide-site/) — An Android camera app that shows composition guides before you shoot. Photos never leave the phone. In Korean.
 
 &nbsp;
 
