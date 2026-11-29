@@ -1,4 +1,4 @@
-I build tools that work offline — Kubernetes tooling, self-hosted apps, and local-first developer tools. Mostly Go and TypeScript.
+I build tools that work offline — Kubernetes tooling, self-hosted apps, local-first developer tools, and Claude skills. Mostly Go and TypeScript.
 
 Your data stays on your servers. Every answer comes with evidence.
 
@@ -26,6 +26,11 @@ Your data stays on your servers. Every answer comes with evidence.
 - [**team-leader**](https://github.com/spro1/team-leader-skill) — Ten skills for team leads: weekly reports, meeting actions, decision docs, 1:1s and delivery checks.
 - [**business-review**](https://github.com/spro1/business-review-skill) — An investment-committee review of a business idea: researched, scored, and a Go / Conditional / No-go verdict.
 - [**card-news**](https://github.com/spro1/card-news-skill) — Any topic into a fact-checked Instagram card-news set, rendered as PNGs.
+
+**🎲 Side projects**
+
+- [**lotto-lab**](https://spro1.github.io/lotto-lab/) — A lotto 6/45 stats lab that grades its own picks every week against random ones. GitHub Actions and Pages, no server. In Korean.
+- [**CutGuide**](https://spro1.github.io/cutguide-site/) — An Android camera app that shows composition guides before you shoot. Photos never leave the phone. In Korean.
 
 &nbsp;
 
