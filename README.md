@@ -27,10 +27,6 @@ Your data stays on your servers. Every answer comes with evidence.
 - [**business-review**](https://github.com/spro1/business-review-skill) — An investment-committee review of a business idea: researched, scored, and a Go / Conditional / No-go verdict.
 - [**card-news**](https://github.com/spro1/card-news-skill) — Any topic into a fact-checked Instagram card-news set, rendered as PNGs.
 
-**🎲 Side projects**
-
-- [**lotto-lab**](https://spro1.github.io/lotto-lab/) — A lotto 6/45 stats lab that grades its own picks every week against random ones. GitHub Actions and Pages, no server. In Korean.
-
 &nbsp;
 
 <sub>Go · TypeScript · Kubernetes · PostgreSQL · Docker · Helm</sub>
