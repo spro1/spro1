@@ -9,6 +9,7 @@ Your data stays on your servers. Every answer comes with evidence.
 - [**topo-impact**](https://github.com/spro1/kubectl-topo-impact) — See why your Kubernetes resources are connected, and what breaks before you change them. A read-only `kubectl` plugin.
 - [**resize-status**](https://github.com/spro1/kubectl-resize-status) — See why an in-place pod resize hasn't been applied, and whether the next one will fit. A read-only `kubectl` plugin.
 - [**resizeback**](https://github.com/spro1/resizeback) — Turn VPA recommendations into pull requests on your Helm values, Kustomize patches or manifests. A GitOps operator, in alpha.
+- [**reconcause**](https://github.com/spro1/reconcause) — Tells a controller-runtime Reconciler why it was called: which event, which change, and whether it was its own write. Logs, metrics and test assertions.
 - [**K8s Flow**](https://spro1.github.io/kubernetes-study-web/) — See how Kubernetes actually works, one animated step at a time. 149 interactive lessons, no sign-up.
 - [**awesome-airgapped-kubernetes**](https://github.com/spro1/awesome-airgapped-kubernetes) — Tools, gotchas, and guides for running Kubernetes without internet access.
 
@@ -20,6 +21,13 @@ Your data stays on your servers. Every answer comes with evidence.
 **🔧 Developer tools**
 
 - [**rintel**](https://github.com/spro1/rintel-code) — Repository intelligence. Who calls what, what a change breaks, and what to fix, from static analysis.
+- [**sandbox-eval**](https://github.com/spro1/sandbox-eval) — Run any GitHub repository in a locked-down container and keep a verdict, a usage guide and screenshots as proof.
+
+**📦 Go libraries**
+
+- [**hwpkit**](https://github.com/spro1/hwpkit) — Read Korean HWP and HWPX documents in pure Go and get Markdown, JSON or plain text. Ready for LLM and RAG pipelines.
+- [**krid**](https://github.com/spro1/krid) — Validate, normalize and mask Korean ID numbers, phone numbers and postal codes.
+- [**aho-corasick**](https://github.com/spro1/aho-corasick) — Fast, zero-dependency multi-pattern string search.
 
 **🧩 Claude skills**
 
